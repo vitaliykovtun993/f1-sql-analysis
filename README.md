@@ -5,7 +5,11 @@ SQL analysis of Formula 1 race data (1950–2024) using PostgreSQL.
 **Dataset:** [Formula 1 Race Data](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data)  
 **Tools:** PostgreSQL 17, DBeaver
 
+## Dashboard
 
+Interactive Tableau dashboard with key F1 insights:
+
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/kovtun.vitaliy/viz/F1AnalyticsDashboard/Dashboard1)
 
 ## Queries & Insights
 
